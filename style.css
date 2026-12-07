@@ -303,3 +303,35 @@ body {
         padding: 8px;
     }
 }
+
+
+/* Default: Light Mode */
+a {
+    color: yellow;
+    background-color: black;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+
+    a {
+        color: yellow;
+        background-color: black;  
+    }
+
+    a:hover {
+        color: #ffffff;
+    }
+
+    a:visited {
+        color: limegreen;
+    }
+
+    a:focus-visible {
+        outline: 2px solid #ffffff;
+        outline-offset: 3px;
+    }
+
+}
